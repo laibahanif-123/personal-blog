@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Blog</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+   <link rel="stylesheet" href="blog.css">
+</head>
+<body class="bg-gray-100 min-h-screen flex flex-col">
+    <header class="bg-gray-800 text-white py-6 shadow-md">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl font-bold">My Personal Blog</h1>
+        </div>
+    </header>
+
+    <div class="container mx-auto px-4 py-8 flex-grow">
+        <div class="main-content flex flex-col md:flex-row gap-6">
+            
+            <aside class="sidebar w-full md:w-1/4 bg-white p-6 rounded-lg shadow-md">
+                <div class="mb-6">
+                    <h2 class="text-2xl font-semibold mb-4 text-gray-800">Search Posts</h2>
+                    <input type="text" id="searchInput" placeholder="Search by title..."
+                           class="w-full p-3 border border-gray-300 rounded-md focus:ring-blue-500 focus:border-blue-500">
+                </div>
+
+                <div class="mb-6">
+                    <h2 class="text-2xl font-semibold mb-4 text-gray-800">Categories</h2>
+                    <div id="categoryFilter" class="filter-container space-y-2 md:space-y-0 md:flex md:flex-wrap md:gap-2">
+                        
+                    </div>
+                </div>
+            </aside>
+
+            <section class="blog-posts flex-grow w-full md:w-3/4">
+                <div id="postList" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                   
+                    
+                </div>
+
+               
+                <div id="paginationControls" class="flex justify-center items-center mt-8 space-x-2">
+                    
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <footer class="bg-gray-800 text-white py-4 mt-8">
+        <div class="container mx-auto px-4 text-center text-sm">
+            &copy; 2023 My Personal Blog. All rights reserved.
+        </div>
+    </footer>
+
+   
+    <script src="blog.js"></script> 
+</body>
+</html>
